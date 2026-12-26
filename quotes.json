@@ -1,0 +1,895 @@
+[
+  {
+    "id": 1,
+    "collection": 1,
+    "documentNumber": 1,
+    "text": "Навчатися без роздумів марно, а розмірковувати без навчання небезпечно.",
+    "author": "Конфуцій",
+    "source": "«Лунь юй», 2.15",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Знання"
+    ],
+    "question": "Чого у вашому житті зараз більше: навчання чи роздумів?",
+    "audio": "audio/q001.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 2,
+    "collection": 1,
+    "documentNumber": 2,
+    "text": "Подорож у тисячу верст починається з одного кроку.",
+    "author": "Лао-цзи",
+    "source": "«Дао де цзін», розд. 64",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Праця",
+      "Зміни"
+    ],
+    "question": "Який перший крок ви відкладаєте?",
+    "audio": "audio/q002.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 3,
+    "collection": 1,
+    "documentNumber": 3,
+    "text": "Не ненавистю долають те, що породжене ненавистю. Його вгамовує любов. Такий вічний закон.",
+    "author": "Дгаммапада",
+    "source": "«Дгаммапада», 5",
+    "tradition": "Індія",
+    "year": -400,
+    "themes": [
+      "Мир",
+      "Любов"
+    ],
+    "question": "Кому ви можете відповісти спокійно, а не гнівом?",
+    "audio": "audio/q003.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 4,
+    "collection": 1,
+    "documentNumber": 4,
+    "text": "Одна ластівка не робить літа, і один день теж. Так само один день чи коротка пора ще не роблять людину щасливою.",
+    "author": "Арістотель",
+    "source": "«Нікомахова етика», I.7, переказ",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Щастя",
+      "Життя"
+    ],
+    "question": "Що для вас означає щасливе життя, а не лише щасливий день?",
+    "audio": "audio/q004.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 5,
+    "collection": 1,
+    "documentNumber": 5,
+    "text": "Найкращий спосіб помститися — не стати схожим на того, хто тебе скривдив.",
+    "author": "Марк Аврелій",
+    "source": "«Роздуми», VI.6, переказ",
+    "tradition": "Рим",
+    "year": 170,
+    "themes": [
+      "Мир",
+      "Свобода"
+    ],
+    "question": "Що допоможе вам залишитися собою, коли вас скривдили?",
+    "audio": "audio/q005.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 6,
+    "collection": 1,
+    "documentNumber": 6,
+    "text": "Розгніватися може кожен. Важче розгніватися на того, на кого слід, тією мірою, якою слід, у доречний час, з належної причини й у належний спосіб.",
+    "author": "Арістотель",
+    "source": "«Нікомахова етика», II.9, переказ",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Знання",
+      "Спокій"
+    ],
+    "question": "У якій ситуації ваш гнів потребує міри?",
+    "audio": "audio/q006.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 7,
+    "collection": 1,
+    "documentNumber": 7,
+    "text": "Здебільшого мовчи. А коли говориш, кажи лише потрібне й небагатьма словами.",
+    "author": "Епіктет",
+    "source": "«Енхірідіон», §33, переказ",
+    "tradition": "Рим",
+    "year": 108,
+    "themes": [
+      "Спокій",
+      "Знання"
+    ],
+    "question": "Які слова сьогодні справді потрібні?",
+    "audio": "audio/q007.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 8,
+    "collection": 1,
+    "documentNumber": 8,
+    "text": "Люди шукають спокою за містом, біля моря чи в горах. Та ти можеш будь-коли усамітнитися в собі.",
+    "author": "Марк Аврелій",
+    "source": "«Роздуми», IV.3, переказ",
+    "tradition": "Рим",
+    "year": 170,
+    "themes": [
+      "Спокій",
+      "Життя"
+    ],
+    "question": "Де ви можете знайти спокій просто зараз?",
+    "audio": "audio/q008.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 9,
+    "collection": 1,
+    "documentNumber": 9,
+    "text": "Мудрий шукає друга не для того, щоб той був поруч, коли він захворіє, а щоб самому бути поруч, коли захворіє друг.",
+    "author": "Сенека",
+    "source": "«Моральні листи до Луцілія», 9.8, переказ",
+    "tradition": "Рим",
+    "year": 60,
+    "themes": [
+      "Дружба",
+      "Любов"
+    ],
+    "question": "Кому ви можете бути опорою сьогодні?",
+    "audio": "audio/q009.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 10,
+    "collection": 1,
+    "documentNumber": 10,
+    "text": "Що не на користь бджолиному рою, те не на користь і бджолі.",
+    "author": "Марк Аврелій",
+    "source": "«Роздуми», VI.54, переказ",
+    "tradition": "Рим",
+    "year": 170,
+    "themes": [
+      "Мир",
+      "Життя"
+    ],
+    "question": "У чому сьогодні ваші інтереси збігаються з інтересами спільноти?",
+    "audio": "audio/q010.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 11,
+    "collection": 1,
+    "documentNumber": 11,
+    "text": "Поки не знаєш, чому людина так вчинила, звідки тобі знати, що вона вчинила погано?",
+    "author": "Епіктет",
+    "source": "«Енхірідіон», §45, переказ",
+    "tradition": "Рим",
+    "year": 108,
+    "themes": [
+      "Знання",
+      "Мир"
+    ],
+    "question": "Про чий вчинок ви могли б спочатку дізнатися більше?",
+    "audio": "audio/q011.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 12,
+    "collection": 1,
+    "documentNumber": 12,
+    "text": "Любити — це бажати людині добра заради неї самої, а не заради себе, і робити для цього те, що у твоїх силах.",
+    "author": "Арістотель",
+    "source": "«Риторика», II.4, переказ",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Любов",
+      "Дружба"
+    ],
+    "question": "Що доброго ви можете зробити для близької людини заради неї самої?",
+    "audio": "audio/q012.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 13,
+    "collection": 1,
+    "documentNumber": 13,
+    "text": "Ми всі — частини одного великого цілого. Природа зробила нас рідними.",
+    "author": "Сенека",
+    "source": "«Моральні листи до Луцілія», 95.52, переказ",
+    "tradition": "Рим",
+    "year": 60,
+    "themes": [
+      "Мир",
+      "Любов"
+    ],
+    "question": "Що сьогодні допомагає вам відчувати зв’язок з іншими?",
+    "audio": "audio/q013.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 14,
+    "collection": 1,
+    "documentNumber": 14,
+    "text": "В одну й ту саму річку не можна ввійти двічі.",
+    "author": "Геракліт, у переказі Платона",
+    "source": "Платон, «Кратил», 402a, переказ",
+    "tradition": "Греція",
+    "year": -500,
+    "themes": [
+      "Зміни"
+    ],
+    "question": "Що змінилося з часу, коли ви востаннє опинилися в подібній ситуації?",
+    "audio": "audio/q014.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 15,
+    "collection": 1,
+    "documentNumber": 15,
+    "text": "Друг — це інший я.",
+    "author": "Арістотель",
+    "source": "«Нікомахова етика», книга IX",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Дружба"
+    ],
+    "question": "Поруч із ким ви можете бути собою?",
+    "audio": "audio/q015.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 16,
+    "collection": 1,
+    "documentNumber": 16,
+    "text": "Пізнай самого себе.",
+    "author": "Дельфійський вислів",
+    "source": "Дельфійський вислів",
+    "tradition": "Греція",
+    "year": -600,
+    "themes": [
+      "Знання",
+      "Свобода"
+    ],
+    "question": "Що нового ви помітили в собі останнім часом?",
+    "audio": "audio/q016.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 17,
+    "collection": 1,
+    "documentNumber": 17,
+    "text": "Що я знаю?",
+    "author": "Мішель де Монтень",
+    "source": "«Проби», II.12",
+    "tradition": "Європа",
+    "year": 1580,
+    "themes": [
+      "Знання"
+    ],
+    "question": "Яку свою впевненість ви могли б поставити під сумнів?",
+    "audio": "audio/q017.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 18,
+    "collection": 1,
+    "documentNumber": 18,
+    "text": "Знання саме по собі є силою.",
+    "author": "Френсіс Бекон",
+    "source": "«Священні роздуми», 1597",
+    "tradition": "Європа",
+    "year": 1597,
+    "themes": [
+      "Знання"
+    ],
+    "question": "Яке знання може допомогти вам діяти?",
+    "audio": "audio/q018.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 19,
+    "collection": 1,
+    "documentNumber": 19,
+    "text": "Світ ловив мене, та не спіймав.",
+    "author": "Григорій Сковорода",
+    "source": "Надгробний напис",
+    "tradition": "Україна",
+    "year": 1794,
+    "themes": [
+      "Свобода"
+    ],
+    "question": "Що сьогодні дає вам відчуття внутрішньої свободи?",
+    "audio": "audio/q019.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 20,
+    "collection": 1,
+    "documentNumber": 20,
+    "text": "Не місце красить людину, а людина місце.",
+    "author": "Народне прислів’я",
+    "source": "Народна мудрість",
+    "tradition": "Україна",
+    "year": null,
+    "themes": [
+      "Життя",
+      "Мир"
+    ],
+    "question": "Що ви привносите в місце, де перебуваєте?",
+    "audio": "audio/q020.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 21,
+    "collection": 1,
+    "documentNumber": 21,
+    "text": "Ранок мудріший за вечір.",
+    "author": "Народне прислів’я",
+    "source": "Народна мудрість",
+    "tradition": "Україна",
+    "year": null,
+    "themes": [
+      "Спокій",
+      "Мир"
+    ],
+    "question": "Яке рішення ви можете залишити до ранку?",
+    "audio": "audio/q021.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 22,
+    "collection": 1,
+    "documentNumber": 22,
+    "text": "Нема лиха без добра.",
+    "author": "Народне прислів’я",
+    "source": "Народна мудрість",
+    "tradition": "Україна",
+    "year": null,
+    "themes": [
+      "Зміни",
+      "Життя"
+    ],
+    "question": "Що допомагало вам бачити можливості в складному досвіді?",
+    "audio": "audio/q022.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 23,
+    "collection": 1,
+    "documentNumber": 23,
+    "text": "Від поспіху не чекай благословення.",
+    "author": "Прислів’я мовою суахілі",
+    "source": "Народна мудрість",
+    "tradition": "Африка",
+    "year": null,
+    "themes": [
+      "Спокій",
+      "Праця"
+    ],
+    "question": "Де вам сьогодні краще не поспішати?",
+    "audio": "audio/q023.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 24,
+    "collection": 1,
+    "documentNumber": 24,
+    "text": "Сім разів упадеш — вісім разів підведися.",
+    "author": "Японське прислів’я",
+    "source": "Народна мудрість",
+    "tradition": "Японія",
+    "year": null,
+    "themes": [
+      "Зміни",
+      "Праця"
+    ],
+    "question": "Що допомагає вам підводитися після невдач?",
+    "audio": "audio/q024.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 25,
+    "collection": 1,
+    "documentNumber": 25,
+    "text": "Кожна зустріч буває лише раз.",
+    "author": "Японський вислів",
+    "source": "Іті-го іті-е",
+    "tradition": "Японія",
+    "year": null,
+    "themes": [
+      "Життя",
+      "Дружба"
+    ],
+    "question": "Якій зустрічі сьогодні варто приділити всю свою увагу?",
+    "audio": "audio/q025.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 26,
+    "collection": 2,
+    "documentNumber": 25,
+    "text": "Кожна зустріч буває лише раз.",
+    "author": "Японський вислів",
+    "source": "Іті-го іті-е",
+    "tradition": "Японія",
+    "year": null,
+    "themes": [
+      "Життя",
+      "Дружба"
+    ],
+    "question": "Якій зустрічі сьогодні варто приділити всю свою увагу?",
+    "audio": "audio/q026.mp3",
+    "published": false,
+    "rightsStatus": "unreviewed",
+    "duplicateOf": 25
+  },
+  {
+    "id": 27,
+    "collection": 2,
+    "documentNumber": 26,
+    "text": "Побачивши гідну людину, подумай, як стати їй рівнею. Побачивши негідну, придивися до себе.",
+    "author": "Конфуцій",
+    "source": "«Лунь юй», 4.17",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Знання",
+      "Дружба"
+    ],
+    "question": "Чого ви можете навчитися у гідної людини, а що помітити в собі?",
+    "audio": "audio/q027.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 28,
+    "collection": 2,
+    "documentNumber": 27,
+    "text": "Помилитися й не виправити помилки — ось що насправді означає помилитися.",
+    "author": "Конфуцій",
+    "source": "«Лунь юй», 15.30",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Знання",
+      "Зміни"
+    ],
+    "question": "Яку помилку ви можете виправити?",
+    "audio": "audio/q028.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 29,
+    "collection": 2,
+    "documentNumber": 28,
+    "text": "Хто здатен дати каламутній воді відстоятися, доки вона сама не стане прозорою?",
+    "author": "Лао-цзи",
+    "source": "«Дао де цзін», розд. 15",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Спокій"
+    ],
+    "question": "Чому у вашому житті варто дати час, щоб воно прояснилося?",
+    "audio": "audio/q029.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 30,
+    "collection": 2,
+    "documentNumber": 29,
+    "text": "У навчанні щодня щось додаєш. На Шляху щодня від чогось відмовляєшся.",
+    "author": "Лао-цзи",
+    "source": "«Дао де цзін», розд. 48",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Знання",
+      "Свобода"
+    ],
+    "question": "Від чого ви могли б відмовитися, щоб стало легше бачити суттєве?",
+    "audio": "audio/q030.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 31,
+    "collection": 2,
+    "documentNumber": 30,
+    "text": "Один чоловік так хотів, щоб сходи росли швидше, що потягнув кожен паросток угору. Коли його син прийшов на поле, сходи вже зів’яли.",
+    "author": "Мен-цзи",
+    "source": "«Мен-цзи», 2А:2, переказ",
+    "tradition": "Китай",
+    "year": -320,
+    "themes": [
+      "Праця",
+      "Спокій"
+    ],
+    "question": "Який процес ви намагаєтеся прискорити, хоча йому потрібен час?",
+    "audio": "audio/q031.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 32,
+    "collection": 2,
+    "documentNumber": 31,
+    "text": "Ти засмучуєшся, що твоє дерево ні на що не годиться. А чом би не прилягти в його затінку? Зате його не зрубають.",
+    "author": "Чжуан-цзи",
+    "source": "«Чжуан-цзи», розд. 1, переказ",
+    "tradition": "Китай",
+    "year": -300,
+    "themes": [
+      "Спокій",
+      "Щастя"
+    ],
+    "question": "Що у вашому житті цінне саме по собі, без користі?",
+    "audio": "audio/q032.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 33,
+    "collection": 2,
+    "documentNumber": 32,
+    "text": "Дивися на того, хто вказує тобі на твої помилки, як на людину, що показала, де сховано скарб.",
+    "author": "Дгаммапада",
+    "source": "«Дгаммапада», 76, переказ",
+    "tradition": "Індія",
+    "year": -400,
+    "themes": [
+      "Знання",
+      "Дружба"
+    ],
+    "question": "Хто допомагає вам бачити те, чого ви не помічаєте?",
+    "audio": "audio/q033.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 34,
+    "collection": 2,
+    "documentNumber": 33,
+    "text": "Дурень, який бачить власну дурість, бодай у цьому вже мудрий. А хто вважає себе мудрим і не помічає власної дурості, той і справді дурень.",
+    "author": "Дгаммапада",
+    "source": "«Дгаммапада», 63, переказ",
+    "tradition": "Індія",
+    "year": -400,
+    "themes": [
+      "Знання"
+    ],
+    "question": "Чого ви ще не знаєте про себе?",
+    "audio": "audio/q034.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 35,
+    "collection": 2,
+    "documentNumber": 34,
+    "text": "Краще одне слово, від якого стає спокійніше, ніж тисяча слів без сенсу.",
+    "author": "Дгаммапада",
+    "source": "«Дгаммапада», 100, переказ",
+    "tradition": "Індія",
+    "year": -400,
+    "themes": [
+      "Спокій",
+      "Мир"
+    ],
+    "question": "Яке одне слово ви можете сказати сьогодні, щоб комусь стало спокійніше?",
+    "audio": "audio/q035.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 36,
+    "collection": 2,
+    "documentNumber": 35,
+    "text": "У темряві люди обмацували слона, і кожен описував його по-своєму. Якби в кожного була свічка, суперечка б ущухла.",
+    "author": "Джалаладдін Румі",
+    "source": "«Маснаві», книга III, переказ",
+    "tradition": "Близький Схід",
+    "year": 1260,
+    "themes": [
+      "Знання",
+      "Мир"
+    ],
+    "question": "З ким ви сперечаєтеся, бо обоє бачите лише частину цілого?",
+    "audio": "audio/q036.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 37,
+    "collection": 2,
+    "documentNumber": 36,
+    "text": "Хто чекає, поки навчиться, і лише тоді збирається показати людям свою роботу, так і не опанує ремесла.",
+    "author": "Йосіда Кенко",
+    "source": "«Записки від нудьги», епізод 150, переказ",
+    "tradition": "Японія",
+    "year": 1330,
+    "themes": [
+      "Праця",
+      "Знання"
+    ],
+    "question": "Що ви відкладаєте, бо вам іще бракує вміння?",
+    "audio": "audio/q037.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 38,
+    "collection": 2,
+    "documentNumber": 37,
+    "text": "Не збирай докупи всі біди, яких іще чекаєш від життя. Спитай себе: що в тому, що відбувається зараз, справді нестерпне?",
+    "author": "Марк Аврелій",
+    "source": "«Роздуми», 8.36, переказ",
+    "tradition": "Рим",
+    "year": 170,
+    "themes": [
+      "Спокій",
+      "Життя"
+    ],
+    "question": "Що у вашій ситуації важко витримати зараз, а чого ви лише очікуєте?",
+    "audio": "audio/q038.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 39,
+    "collection": 2,
+    "documentNumber": 38,
+    "text": "Коли людина нам подобається, її провина здається дрібницею. Коли ми її ненавидимо, усе навпаки.",
+    "author": "Арістотель",
+    "source": "«Риторика», переказ",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Мир",
+      "Любов"
+    ],
+    "question": "Кому ви сьогодні пробачаєте більше, бо ця людина вам дорога?",
+    "audio": "audio/q039.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 40,
+    "collection": 2,
+    "documentNumber": 39,
+    "text": "Коли доходжу до складного місця, не покладаюся на звичку. Дивлюся уважніше, сповільнююся й ледь рухаю ножем.",
+    "author": "Чжуан-цзи",
+    "source": "«Чжуан-цзи», розд. 3, переказ",
+    "tradition": "Китай",
+    "year": -300,
+    "themes": [
+      "Праця",
+      "Знання"
+    ],
+    "question": "Якому складному місцю у вашій справі потрібно приділити більше уваги?",
+    "audio": "audio/q040.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 41,
+    "collection": 2,
+    "documentNumber": 40,
+    "text": "Якщо прийшов до сусіда по вогонь, не залишайся просто грітися біля його вогнища. Візьми вогню й розпали своє. Так само слухай і вчителя.",
+    "author": "Плутарх",
+    "source": "«Про слухання», переказ",
+    "tradition": "Греція",
+    "year": 100,
+    "themes": [
+      "Знання",
+      "Праця"
+    ],
+    "question": "Що ви взяли від своїх учителів і зробили власним?",
+    "audio": "audio/q041.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 42,
+    "collection": 2,
+    "documentNumber": 41,
+    "text": "Розум мудрого схожий на дзеркало: він не тягнеться за тим, що ще не прийшло, і не втримує того, що вже пішло.",
+    "author": "Чжуан-цзи",
+    "source": "«Чжуан-цзи», розд. 7, переказ",
+    "tradition": "Китай",
+    "year": -300,
+    "themes": [
+      "Спокій",
+      "Знання"
+    ],
+    "question": "За що ви досі тримаєтеся і чого тривожно чекаєте заздалегідь?",
+    "audio": "audio/q042.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 43,
+    "collection": 2,
+    "documentNumber": 42,
+    "text": "Якщо вдовольнятися тим, що вже відкрили інші, нічого нового не дізнаєшся. Хто тільки йде слідом, той навіть не шукає.",
+    "author": "Сенека",
+    "source": "«Моральні листи до Луцілія», 33, переказ",
+    "tradition": "Рим",
+    "year": 60,
+    "themes": [
+      "Знання",
+      "Свобода"
+    ],
+    "question": "Що ви приймаєте на віру лише тому, що так казали до вас?",
+    "audio": "audio/q043.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 44,
+    "collection": 2,
+    "documentNumber": 43,
+    "text": "Не приймайте вчення лише тому, що так каже ваш наставник. Подивіться самі, до чого воно веде: до добра чи до страждання.",
+    "author": "Будда",
+    "source": "Калама-сутта, переказ",
+    "tradition": "Індія",
+    "year": -500,
+    "themes": [
+      "Знання",
+      "Свобода"
+    ],
+    "question": "Яке переконання вам варто перевірити власним досвідом?",
+    "audio": "audio/q044.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 45,
+    "collection": 2,
+    "documentNumber": 44,
+    "text": "Одна ластівка не робить літа. І одного вдалого дня замало, щоб назвати життя щасливим.",
+    "author": "Арістотель",
+    "source": "«Нікомахова етика», I.7, переказ",
+    "tradition": "Греція",
+    "year": -340,
+    "themes": [
+      "Щастя",
+      "Життя"
+    ],
+    "question": "Який маленький вдалий день ви готові помітити?",
+    "audio": "audio/q045.mp3",
+    "published": false,
+    "rightsStatus": "unreviewed",
+    "duplicateOf": 4
+  },
+  {
+    "id": 46,
+    "collection": 2,
+    "documentNumber": 45,
+    "text": "Обирай тих, поруч із ким стаєш кращим. І не відштовхуй тих, кому можеш допомогти сам. Адже ми вчимося й тоді, коли навчаємо.",
+    "author": "Сенека",
+    "source": "«Моральні листи до Луцілія», переказ",
+    "tradition": "Рим",
+    "year": 60,
+    "themes": [
+      "Дружба",
+      "Знання"
+    ],
+    "question": "Поруч із ким ви стаєте кращими і кому можете допомогти самі?",
+    "audio": "audio/q046.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 47,
+    "collection": 2,
+    "documentNumber": 46,
+    "text": "Я знайшов майстрів, які знали багато такого, чого я не знав. Але кожен, хто добре знав своє ремесло, гадав, що так само добре розуміється й на всьому іншому.",
+    "author": "Сократ у викладі Платона",
+    "source": "Платон, «Апологія Сократа», 22d, переказ",
+    "tradition": "Греція",
+    "year": -390,
+    "themes": [
+      "Знання"
+    ],
+    "question": "У чому ви почуваєтеся вправі судити, хоча не є майстром?",
+    "audio": "audio/q047.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 48,
+    "collection": 2,
+    "documentNumber": 47,
+    "text": "У лісі я придивляюся до того, як виросло кожне дерево. Якщо в його формі вже бачу майбутню підставку для дзвона, беруся до роботи. Якщо ні, залишаю дерево в спокої.",
+    "author": "Чжуан-цзи",
+    "source": "«Чжуан-цзи», розд. 19, переказ",
+    "tradition": "Китай",
+    "year": -300,
+    "themes": [
+      "Праця",
+      "Сенс"
+    ],
+    "question": "За яку справу варто братися лише тоді, коли ви вже бачите її форму?",
+    "audio": "audio/q048.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 49,
+    "collection": 2,
+    "documentNumber": 48,
+    "text": "Коли щось трапляється, запитай себе: яка моя здатність тут стане в пригоді? Якщо тебе образили, може знадобитися терпіння.",
+    "author": "Епіктет",
+    "source": "«Енхірідіон», 10, переказ",
+    "tradition": "Рим",
+    "year": 108,
+    "themes": [
+      "Спокій",
+      "Життя"
+    ],
+    "question": "Яка ваша здатність стане у пригоді в сьогоднішній складній ситуації?",
+    "audio": "audio/q049.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  },
+  {
+    "id": 50,
+    "collection": 2,
+    "documentNumber": 49,
+    "text": "Посудину ліплять із глини. Та воду вміщує не глина, а порожнеча, яку залишили всередині.",
+    "author": "Лао-цзи",
+    "source": "«Дао де цзін», розд. 11, переказ",
+    "tradition": "Китай",
+    "year": -500,
+    "themes": [
+      "Сенс",
+      "Життя"
+    ],
+    "question": "Яку порожнечу у своєму житті ви могли б не заповнювати?",
+    "audio": "audio/q050.mp3",
+    "published": true,
+    "rightsStatus": "unreviewed"
+  }
+]
