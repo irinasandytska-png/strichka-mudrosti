@@ -1199,7 +1199,7 @@ label.hint { margin: 0; }
 
   /* ---------- уведомления с цитатами ---------- */
   var API = "https://strichka-push.irina-sandytska.workers.dev";
-  var VAPID_PUBLIC = ""; // Insert new Ukrainian public key before deployment.
+  var VAPID_PUBLIC = "BEPtaB76yXTkcDtIswDiz6zxQ4p-zwAZPmk3l0s6E7AhLkY7ehek0SEWPSvIybH3HkELA-wE0FATqWYX27wSKiA";
   function b64u(s) {
     var p = "=".repeat((4 - s.length % 4) % 4), b = (s + p).replace(/-/g, "+").replace(/_/g, "/"), r = atob(b), o = new Uint8Array(r.length);
     for (var i = 0; i < r.length; i++) o[i] = r.charCodeAt(i);
